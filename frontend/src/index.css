@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+#problems-container::-webkit-scrollbar{
+    display: none;
+}
+
+#description-container::-webkit-scrollbar{
+    display: none;
+}
+
+#testcase-container::-webkit-scrollbar{
+    display: none;
+}
+#result-container::-webkit-scrollbar{
+    display: none;
+}
+
+#skill-container::-webkit-scrollbar{
+    display: none;
+}
+
+#submitted-container::-webkit-scrollbar{
+    display: none;
+} 
+
+.leaderboard-container::-webkit-scrollbar{
+    display: none;
+}
