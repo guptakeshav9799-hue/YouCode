@@ -1,3 +1,6 @@
+const path = require('path')
+require('dotenv').config({ path: path.join(__dirname, '.env') })
+
 const express = require('express')
 const app = express()
 
@@ -20,7 +23,6 @@ const problemModel = require('./models/problem')
 
 const fs = require("fs");
 const { exec } = require("child_process");
-const path = require("path");
 
 const problem = require('./models/problem');
 

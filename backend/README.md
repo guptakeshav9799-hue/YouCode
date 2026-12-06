@@ -1,13 +1,14 @@
 # Backend
 
-Install dependencies with `npm install`, set a strong, unique `JWT_SECRET` in
-the environment, then start the server with `node index.js`.
+Install dependencies with `npm install`, copy `.env.example` to `.env`, set a
+strong, unique `JWT_SECRET` in `.env`, then start the server with
+`node index.js`.
 
-For PowerShell, set the variable for the current terminal with:
+For PowerShell, create the local environment file with:
 
 ```powershell
-$env:JWT_SECRET = "<your-secret>"
+Copy-Item .env.example .env
 ```
 
-Do not commit the secret to the repository. The backend also expects MongoDB
+Keep `.env` and private key files out of Git. The backend also expects MongoDB
 to be available at `mongodb://127.0.0.1:27017/code5`.
